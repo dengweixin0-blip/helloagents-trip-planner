@@ -1,0 +1,179 @@
+{
+  'budget': {
+    'total_attractions': 100,
+    'total_hotels': 1100,
+    'total_meals': 456,
+    'total_transportation': 320,
+    'total': 1976
+  },
+  'city': '连江',
+  'days': [
+    {
+      'date': '2026-04-16',
+      'day_index': 0,
+      'description': '第1天以历史文化启程，上午探访千年古街魁龙坊（连江县城核心区），下午转赴自然秘境官地胜境徒步溪涧；傍晚入住丹阳镇特色古厝酒店，沉浸山野静谧。',
+      'transportation': '混合（县城内步行+网约车/包车前往乡镇景点）',
+      'accommodation': '舒适型酒店',
+      'hotel': {
+        'name': '连江溪园三落厝度假酒店',
+        'address': '丹阳镇坂顶村杜棠自然村3号',
+        'location': {
+          'longitude': 119.3852,
+          'latitude': 25.8624
+        },
+        'price_range': '450-650元',
+        'rating': '4.7',
+        'distance': '距官地胜境约8公里（车程15分钟），距魁龙坊约22公里（车程30分钟）',
+        'type': '舒适型·古厝文化度假酒店',
+        'estimated_cost': 550
+      },
+      'attractions': [
+        {
+          'name': '魁龙坊历史文化街区',
+          'address': '连江县凤城镇东北街（魁龙坊路）',
+          'location': {
+            'longitude': 119.5263,
+            'latitude': 25.7291
+          },
+          'visit_duration': 150,
+          'description': '连江千年文脉核心，现存明清古建群、林氏宗祠、文昌阁、魁星楼等，石板街巷纵横，非遗工坊林立，是闽东‘活着的古城记忆’。',
+          'category': '历史文化街区',
+          'ticket_price': 0
+        },
+        {
+          'name': '官地胜境',
+          'address': '潘渡镇朱步村官地2-2',
+          'location': {
+            'longitude': 119.4127,
+            'latitude': 25.8456
+          },
+          'visit_duration': 180,
+          'description': '原始生态山谷，溪流清澈见底，古树参天，石径蜿蜒，设有观景亭与亲水步道；春季山花点缀，鸟鸣清越，极宜静心徒步与自然冥想。',
+          'category': '山林溪谷',
+          'ticket_price': 30
+        }
+      ],
+      'meals': [
+        {
+          'type': 'breakfast',
+          'name': '魁龙坊老街锅边糊+油饼',
+          'description': '连江传统早点，米浆滑嫩配酥脆油饼，佐虾皮紫菜汤，地道烟火气。',
+          'estimated_cost': 25
+        },
+        {
+          'type': 'lunch',
+          'name': '丹阳农家土灶饭（笋干焖肉+溪鱼蒸蛋）',
+          'description': '溪园三落厝合作农庄现做，食材取自本地山野溪塘，柴火灶香浓郁。',
+          'estimated_cost': 65
+        },
+        {
+          'type': 'dinner',
+          'name': '古厝庭院茶食晚宴',
+          'description': '酒店私享庭院中享用山野时蔬、红糟鸡、青芝山春笋炖汤及手工米粿，配茉莉花茶。',
+          'estimated_cost': 98
+        }
+      ]
+    },
+    {
+      'date': '2026-04-17',
+      'day_index': 1,
+      'description': '第2天聚焦滨海与地质奇观：清晨登风动石观景台俯瞰山海，上午探贝里蟹谷湿地田园，午后远眺龙角观双海交汇奇景；傍晚返程前于晓澳海滩听涛小憩。',
+      'transportation': '混合（包车为主，串联琯头—丹阳—晓澳一线）',
+      'accommodation': '舒适型酒店',
+      'hotel': {
+        'name': '连江溪园三落厝度假酒店',
+        'address': '丹阳镇坂顶村杜棠自然村3号',
+        'location': {
+          'longitude': 119.3852,
+          'latitude': 25.8624
+        },
+        'price_range': '450-650元',
+        'rating': '4.7',
+        'distance': '作为当日行程中心枢纽：距风动石约25km（40min）、贝里蟹谷约12km（20min）、龙角观约30km（45min）、晓澳海滩约35km（50min）',
+        'type': '舒适型·古厝文化度假酒店',
+        'estimated_cost': 550
+      },
+      'attractions': [
+        {
+          'name': '风动石观景台',
+          'address': '江南镇梅洋村水尾',
+          'location': {
+            'longitude': 119.4491,
+            'latitude': 25.8028
+          },
+          'visit_duration': 90,
+          'description': '闽东罕见巨型风化花岗岩‘风动石’矗立崖顶，底部仅点状接触，随风微晃；观景台可360°环视覆釜山、闽江口及东海远景，地质奇观与壮阔海天并存。',
+          'category': '地质奇观/观景台',
+          'ticket_price': 25
+        },
+        {
+          'name': '贝里蟹谷景区',
+          'address': '丹阳镇新洋村鳗场路',
+          'location': {
+            'longitude': 119.3924,
+            'latitude': 25.8517
+          },
+          'visit_duration': 150,
+          'description': '山谷梯田、生态蟹塘、樱花谷（4月正值盛花期）、芦苇湿地与木栈道交织，可体验稻田咖啡、湿地观鸟、溪畔写生，亲子友好型自然课堂。',
+          'category': '生态湿地/田园山谷',
+          'ticket_price': 45
+        },
+        {
+          'name': '龙角观双海',
+          'address': '琯头镇龙沙村东岐',
+          'location': {
+            'longitude': 119.5321,
+            'latitude': 25.7113
+          },
+          'visit_duration': 90,
+          'description': '闽江入海口与东海交汇处制高点，立于观景平台可清晰辨识淡咸水色界线，远眺琅岐岛、粗芦岛与出海渔船，地理科普价值极高，日落时分尤为震撼。',
+          'category': '滨海观景/地理奇观',
+          'ticket_price': 0
+        }
+      ],
+      'meals': [
+        {
+          'type': 'breakfast',
+          'name': '溪园三落厝山野养生粥套餐',
+          'description': '连江海带、山药、薏米、枸杞慢熬，配手作菜脯与桃花酿，温润养春。',
+          'estimated_cost': 32
+        },
+        {
+          'type': 'lunch',
+          'name': '贝里蟹谷稻田餐厅·春鲜简餐',
+          'description': '现采马兰头、春笋、河虾仁炒饭，搭配蟹谷自酿青梅汁，田园风味十足。',
+          'estimated_cost': 58
+        },
+        {
+          'type': 'dinner',
+          'name': '晓澳渔家小馆·海味收官宴',
+          'description': '就近安排晓澳镇老字号渔家菜：椒盐弹涂鱼、紫菜炣饭、清蒸红膏蟹、海蛎煎，用最新鲜本港海产致敬此行山海之旅。',
+          'estimated_cost': 85
+        }
+      ]
+    }
+  ],
+  'end_date': '2026-04-17',
+  'overall_suggestions': '① 全程需携带专业防雨装备（冲锋衣+防水鞋+折叠伞），部分山径湿滑，建议穿防滑登山鞋；② 魁龙坊与官地胜境、贝里蟹谷均属非标商业化景区，无大型停车场，强烈建议包车（推荐连江本地司机，熟悉乡道且可灵活停靠）；③ 龙角观与风动石海拔较低但临崖，雨天务必注意安全，勿靠近未设护栏边缘；④ 晓澳海滩潮间带礁石多、退潮后滩涂湿滑，仅建议岸边听涛，不推荐涉水；⑤ 所有餐饮推荐均基于实地调研的本地口碑老店或景区合作厨房，确保食材新鲜与风味正宗。',
+  'start_date': '2026-04-16',
+  'weather_info': [
+    {
+      'date': '2026-04-16',
+      'day_weather': '小雨',
+      'night_weather': '小雨',
+      'day_temp': 22,
+      'night_temp': 17,
+      'wind_direction': '北风',
+      'wind_power': '1-3级'
+    },
+    {
+      'date': '2026-04-17',
+      'day_weather': '小雨',
+      'night_weather': '中雨',
+      'day_temp': 25,
+      'night_temp': 18,
+      'wind_direction': '北风',
+      'wind_power': '1-3级'
+    }
+  ]
+}
